@@ -1,0 +1,17 @@
+{
+  "name": "campustask",
+  "version": "1.0.0",
+  "description": "A full-stack university task planner powered by Express and SQLite.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}
